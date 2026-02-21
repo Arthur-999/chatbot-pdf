@@ -41,4 +41,4 @@
  Resposta:
  - Documento de teste para verificar leitura de PDF
  - Tema principal: Inteligência Artificial
- - Objetivo: simular tarefas que exigem inteligência humana.
+ - Objetivo: simular tarefas que exigem inteligência humana
